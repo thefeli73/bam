@@ -46,7 +46,7 @@
     "oxlint-tsgolint": "7.0.2009",
     "postcss": "8.5.35",
     "tailwindcss": "4.3.5",
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "typescript": "7.0.2"
   },
   "browserslist": [
