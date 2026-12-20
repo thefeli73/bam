@@ -47,7 +47,7 @@
     "postcss": "8.5.35",
     "tailwindcss": "4.3.5",
     "tsx": "4.23.16",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "browserslist": [
     ">0.5%, last 2 versions, Firefox ESR, not dead"
